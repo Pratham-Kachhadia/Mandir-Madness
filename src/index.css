@@ -1,0 +1,38 @@
+@font-face {
+  font-family: 'Legacy';
+  src: url('/brand/Legacy%20Regular.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root {
+  font-family: 'Legacy', 'Inter', 'Segoe UI', system-ui, sans-serif;
+  line-height: 1.4;
+  color: #edf1ff;
+  background:
+    radial-gradient(1200px circle at 10% -20%, rgba(241, 155, 40, 0.14), transparent 40%),
+    radial-gradient(1100px circle at 100% 0%, rgba(98, 104, 255, 0.18), transparent 42%),
+    #0c1328;
+  min-height: 100%;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

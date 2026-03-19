@@ -1,0 +1,21 @@
+* text=auto eol=lf
+
+# Keep common web assets normalized
+*.css text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+
+# Treat media and 3D assets as binary
+*.docx binary
+*.glb binary
+*.gltf binary
+*.jpg binary
+*.jpeg binary
+*.mtl binary
+*.obj binary
+*.png binary
+*.webp binary
